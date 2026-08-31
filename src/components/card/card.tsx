@@ -1,6 +1,7 @@
+import { type Monster } from "../../App";
 import "./card.css";
 
-const Card = ({ id, name, email }) => {
+const Card = ({ id, name, email }: Monster) => {
     return (
         <div className="card-container">
             <img
